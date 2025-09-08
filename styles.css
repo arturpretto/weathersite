@@ -1,0 +1,266 @@
+* {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    color: white;
+}
+
+body {
+    background-image: url(img/64108.jpg);
+    background-position: center;
+    background-color: rgba(4, 41, 4, 0.826);
+    background-size: auto;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+}
+
+#container {
+    display: flex;
+    justify-content: center; 
+    height: 100vh; 
+    width: 100%;
+}
+
+#main {
+    background-color: transparent;
+    border-radius: 20px;
+    width: 70%;
+    height: auto;
+    margin: 10%;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    border: 2px solid white;
+    position: absolute;
+}
+
+p {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.2em;
+    font-weight: 400;
+    text-align: justify;
+    padding: 5px;
+    color: white;
+    margin: 10px;
+}
+
+ul {
+    width: 95%;
+}
+
+ul li {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.2em;
+    font-weight: 400;
+    text-align: justify;
+    padding: 5px;
+    color: white;
+    margin: 10px;
+}
+
+.neon {
+    text-shadow: 0 0 20px rgb(38, 255, 0);
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    text-align: center;
+    font-family: "Alumni Sans SC", sans-serif;
+}
+
+.neon2 {
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-align: center;
+    font-family: "Alumni Sans SC", sans-serif;
+}
+
+#section1 {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#section2 {
+    width: 100%;
+    height: 50%;
+    text-align: center;
+    position: relative;
+}
+
+#previsao-button {
+    text-decoration: none;
+    color: white;
+    font-size: 2.5em;
+    border: 3px solid white;
+    font-family: "Alumni Sans SC", sans-serif;
+    padding: 10px;
+    border-radius: 15px;
+    transition: 0.7s ease;
+    font-weight: 700;
+    width: 30%;
+    max-width: 1000px;
+    max-height: 300px;
+    position: relative;
+    margin-top: 5dvh;
+    backdrop-filter: blur(10px);
+    background-color: transparent;
+    cursor: pointer;
+    text-align: center;
+}
+
+#previsao-button:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+    transition-delay: 0.2s;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.15);
+}
+
+.searchbox {
+    height: 30px;
+    width: 50%;
+    border-radius: 99px;
+    background-color: rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.523);
+    font-size: 1.1em;
+    font-weight: 500;
+    padding: 10px 16px;
+    outline: none;
+    transition: 0.25s border;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.searchbox:focus {
+    border: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.searchbox::placeholder {
+    color: white;
+}
+
+.searchbtn {
+    position: absolute;
+    right: 25%;
+    background: none;
+    border: none;
+    cursor: pointer;
+    height: 40px;
+    width: 40px;
+}
+
+.material-symbols-outlined {
+    color: white;
+}
+
+.weatherinfo {
+    width: 50%;
+    height: auto;
+    border: 2px solid white;
+    border-radius: 20px;
+    text-align: left;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+    margin-bottom: 30px;
+    left: 22%;
+}
+
+.locationdate {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.6em;
+}
+
+.location {
+    display: flex;
+    gap: 10px;
+}
+
+.weatherpanel {
+    font-size: 1.6em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conditiontxt {
+    font-size: 0.8em;
+}
+
+.humiditytxt {
+    font-size: 0.8em;
+}
+
+.airtxt {
+    font-size: 0.8em;
+}
+
+.weatherimg {
+    width: 120px;
+    width: 120px;
+}
+
+.weatherpanelinfo {
+    text-align: end;
+}
+
+.conditionitem {
+    font-size: 1em;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.conditionitem span {
+    font-size: 40px;
+}
+
+.searchcity {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10%;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchimg {
+    width: fit-content;
+    height: 50dvh;
+}
+
+.imgmsg {
+    height: 100px;
+    width: fit-content;
+}
+
+.imgtxt1 {
+    font-size: 1.6em;
+}
+
+.imgtxt2 {
+    font-weight: 300;
+    font-size: 1.2em;
+}
+
+.citynotfound {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10%;
+    justify-content: center;
+    align-items: center;
+}

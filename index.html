@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/icone.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <title>Eventos Climáticos</title>
+</head>
+<body>
+    <div id="container">
+        <div id="main">
+            <section id="section1">
+                <a href="#section2" id="previsao-button">Clima em tempo real</a>
+                <h1 class="neon">Sobre os eventos climáticos</h1>
+                <h2 class="neon2">Causas</h2>
+                <p>O aquecimento global é uma das principais causas pra esses eventos e consequências e pode agravas ainda mais a situação, tendo em vista o aumento da temperatura global, impactando no clima e gerando cada vez mais eventos climáticos extremos que ameaçam o bem-estar da população. <br>
+No entanto, há ainda outros fatores para o surgimento dessas dificuldades, a falta de fornecimento de serviços médicos se revela um, já que não envolve apenas a distância geográfica dos exames proporcionados mas também o custo dos serviços, assim como a falta de campanhas e políticas públicas, ocasionando em uma baixa nos atendimentos disponibilizados. <br>
+Aponta-se ainda a condição precária de moradia destes grupos vulnerabilizados, o que abrange o acesso a uma rede de esgoto, coleta de lixo, abastecimento de água adequada, infraestrutura e direitos dessa parcela da população que, em sua maioria, situa suas casas em ambientes inadequados e inseguros, com poucas ou nenhuma oportunidade de emprego. <br>
+Todos esses fatores acabam agravando para a condição de vida destes cidadãos, fortalecendo a desigualdade social a partir da negligência estatal.</p>
+                <h2 class="neon2">Consequências</h2>
+                <p>Os eventos climáticos extremos podem causar diversos problemas para a população, principalmente à parte mais pobre, entre essas consequências estão:</p>
+                <ul>
+                    <li>Agravamento da situação social e econômica destes grupos.</li>
+                    <li>Destruição de moradias e meios de subsistência por enchentes, deslizamentos e ventanias em favelas urbanas.</li>
+                    <li>O calor pode diminuir a produtividade da mão de obra.</li>
+                    <li>A escassez de água pode afetar a agricultura, assim como a mesma infectada pode gerar diferentes doenças a quem ingerir, incluindo diarreia, febre tifóide, cólera, hepatite A, leptospirose, entre outras.</li>
+                    <li>Perda de bens materiais e documentos importantes podem agravar a situação de vulnerabilidade.</li>
+                    <li>Interrupção de serviços essenciais como energia elétrica, transporte, abastecimento de água e coleta de lixo, comprometendo o bem-estar mental e físico dos afetados com doenças e outros problemas.</li>
+                </ul>
+                <h2 class="neon2">Formas de mitigação de danos</h2>
+                <p>As formas de mitigação e adaptação aos eventos climáticos são de extrema importância para o desenvolvimento da população, com a camada mais pobre em foco, tendo em vista a melhora no clima a longo prazo e o menor impacto causado por estes fenômenos. Ainda assim, vale evidenciar que a maior parte das medidas de mitigação vem a cargo do Estado, a seguir estão listadas algumas que podem ser adotadas pela população e são úteis para melhorar o bem-estar:</p>
+                <ul>
+                    <li>Economize energia, desligue aparelhos e lâmpadas que não estão sendo usados.</li>
+                    <li>Priorizar a produção de alimentos locais e orgânicos.</li>
+                    <li>Promover o uso de transporte público e bicicletas, reduzindo a emissão de gases de efeito estufa.</li>
+                    <li>Reciclar materiais e priorizar as produções orgânicas e sustentáveis.</li>
+                    <li>Participar de projetos de desenvolvimento local que visem a adaptação e mitigação das mudanças climáticas.</li>
+                    <li>Plante árvores e utilize plantas em sua decoração, ajuda a purificar a atmosfera.</li>
+                    <li>Denuncie desmatamentos e queimadas às autoridades responsáveis.</li>
+                </ul>
+            </section>
+            <section id="section2">
+                <h1 class="neon">Clima em tempo real</h1>
+                <input type="text" placeholder="Digite sua cidade..." class="searchbox">
+                <button class="searchbtn">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <section class="weatherinfo" style="display: none;">
+                    <div class="locationdate">
+                        <div class="location">
+                            <span class="material-symbols-outlined">location_on</span>
+                            <h4 class="country">Brasil</h4>
+                        </div>
+                        <h5 class="currentdate">Sábado, 8 de Junho</h5>
+                    </div>
+                    <div class="weatherpanel">
+                        <img src="img/atmosphere.svg" class="weatherimg">
+                        <div class="weatherpanelinfo">
+                            <h1 class="temp">10 °C</h1>
+                            <h3 class="conditiontxt">Parcialmente nublado</h3>
+                        </div>
+                    </div>
+                    <div class="weatherpanel">
+                        <div class="conditionitem">
+                            <span class="material-symbols-outlined">water_drop</span>
+                            <div class="conditioninfo">
+                                <h5 class="humiditytxt">UMIDADE</h5>
+                                <h5 class="humidityvalue">90%</h5>
+                            </div>
+                        </div>
+                        <div class="conditionitem">
+                            <span class="material-symbols-outlined">air</span>
+                            <div class="conditioninfo">
+                                <h5 class="airtxt">VENTO</h5>
+                                <h5 class="airvalue">5 M/s</h5>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="searchcity">
+                    <img class="searchimg" src="img/search-city.png">
+                    <div class="imgmsg">
+                        <h1 class="imgtxt1">Procure sua cidade</h1>
+                        <h4 class="imgtxt2">Descubra as condições do clima na sua cidade</h4>
+                    </div>
+                </section>
+                <section class="citynotfound" style="display: none;">
+                    <img class="searchimg" src="img/not-found.png">
+                    <div class="imgmsg">
+                        <h1 class="imgtxt1">Procure sua cidade</h1>
+                        <h4 class="imgtxt2">Descubra as condições do clima na sua cidade</h4>
+                    </div>
+                </section>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
